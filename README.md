@@ -1,4 +1,5 @@
-Hi I'm Ganesh
+  I'm Ganesh
+
  I'm a Artificial Intelligence and Data Science student who enjoys learning programming and exploring new technologies.
 
 I'm currently learning different programming languages and improving my coding skills by practising and building small projects.
@@ -23,6 +24,7 @@ I'm currently learning different programming languages and improving my coding s
 - Object-Oriented Programming
 - Web Development
 - Problem Solving
+- HTML / CSS
 
   My Interests
 
